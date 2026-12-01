@@ -1,0 +1,57 @@
+[
+    {
+        "ten_ca": "Sai kiểu dữ liệu",
+        "noi_dung_json": {
+            "ten_nguoi_dung": "Bạn đọc",
+            "so_muc_hien_thi": true,
+            "hien_thi_so_thu_tu": 1
+        },
+        "mong_doi": {
+            "ten_nguoi_dung": "Bạn đọc",
+            "so_muc_hien_thi": 3,
+            "hien_thi_so_thu_tu": true
+        }
+    },
+    {
+        "ten_ca": "Số mục ngoài khoảng",
+        "noi_dung_json": {
+            "ten_nguoi_dung": "Bạn đọc",
+            "so_muc_hien_thi": 8,
+            "hien_thi_so_thu_tu": false
+        },
+        "mong_doi": {
+            "ten_nguoi_dung": "Bạn đọc",
+            "so_muc_hien_thi": 3,
+            "hien_thi_so_thu_tu": false
+        }
+    },
+    {
+        "ten_ca": "Thiếu hai tùy chọn",
+        "noi_dung_json": {
+            "so_muc_hien_thi": 2
+        },
+        "mong_doi": {
+            "ten_nguoi_dung": "Sinh viên",
+            "so_muc_hien_thi": 2,
+            "hien_thi_so_thu_tu": true
+        }
+    },
+    {
+        "ten_ca": "JSON sai cú pháp",
+        "noi_dung_json_raw": "{\"so_muc_hien_thi\":",
+        "mong_doi": {
+            "ten_nguoi_dung": "Sinh viên",
+            "so_muc_hien_thi": 3,
+            "hien_thi_so_thu_tu": true
+        }
+    },
+    {
+        "ten_ca": "JSON có dạng danh sách",
+        "noi_dung_json": [],
+        "mong_doi": {
+            "ten_nguoi_dung": "Sinh viên",
+            "so_muc_hien_thi": 3,
+            "hien_thi_so_thu_tu": true
+        }
+    }
+]

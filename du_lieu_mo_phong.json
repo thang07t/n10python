@@ -1,0 +1,51 @@
+{
+    "ghi_chu": "Bộ dữ liệu mẫu được sinh bởi tao_du_lieu(mssv) với Random('051207020740'). Notebook vẫn tự sinh dữ liệu; tệp này dùng để xem dữ liệu trên GitHub.",
+    "mssv_seed": "051207020740",
+    "nguong_canh_bao": {
+        "toc_do_lon_hon_km_h": 120,
+        "nhien_lieu_nho_hon_phan_tram": 15,
+        "nhiet_do_lon_hon_c": 105
+    },
+    "du_lieu": [
+        {
+            "moc": 1,
+            "toc_do_km_h": 51,
+            "nhien_lieu_phan_tram": 26,
+            "nhiet_do_dong_co_c": 92,
+            "canh_bao": []
+        },
+        {
+            "moc": 2,
+            "toc_do_km_h": 78,
+            "nhien_lieu_phan_tram": 21,
+            "nhiet_do_dong_co_c": 98,
+            "canh_bao": []
+        },
+        {
+            "moc": 3,
+            "toc_do_km_h": 137,
+            "nhien_lieu_phan_tram": 17,
+            "nhiet_do_dong_co_c": 104,
+            "canh_bao": [
+                "Quá tốc độ"
+            ]
+        },
+        {
+            "moc": 4,
+            "toc_do_km_h": 78,
+            "nhien_lieu_phan_tram": 6,
+            "nhiet_do_dong_co_c": 108,
+            "canh_bao": [
+                "Sắp hết nhiên liệu",
+                "Động cơ quá nhiệt"
+            ]
+        },
+        {
+            "moc": 5,
+            "toc_do_km_h": 0,
+            "nhien_lieu_phan_tram": 81,
+            "nhiet_do_dong_co_c": 90,
+            "canh_bao": []
+        }
+    ]
+}
